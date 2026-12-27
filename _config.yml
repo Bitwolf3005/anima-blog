@@ -1,0 +1,6 @@
+title: Anima
+description: Rebuilding the Creatures Docking Station engine, and fixing its bugs to see what happens.
+theme: minima
+markdown: kramdown
+permalink: /:year/:month/:title/
+# baseurl: /anima-blog   # set to the repo name once the GitHub repo exists
