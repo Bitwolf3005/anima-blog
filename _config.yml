@@ -3,4 +3,4 @@ description: Rebuilding the Creatures Docking Station engine, and fixing its bug
 theme: minima
 markdown: kramdown
 permalink: /:year/:month/:title/
-# baseurl: /anima-blog   # set to the repo name once the GitHub repo exists
+baseurl: /anima-blog
